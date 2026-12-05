@@ -1,3 +1,7 @@
+> [!NOTE]
+> As of the 6th of December 2026, Phinix is no longer being maintained.  
+> The main server at `phinix.chat` will no longer be available from the 1st of January 2027.
+
 <h1 align="center">PHINIX</h1>
 <h4 align="center"><i>A RimWorld chat and trading mod</i></h4>
 <p align="center"><img src="../Client/About/Preview.png"></img></p>
